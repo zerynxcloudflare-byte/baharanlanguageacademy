@@ -17,13 +17,13 @@ Bilingual (Persian / English) academy website and Cloudflare Worker API foundati
 - `worker/wrangler.toml` — Worker deployment configuration.
 
 ## Required Cloudflare configuration
-1. In Worker **worker-app**, bind the D1 database as **DB** using database ID `e39bdbeb-1b77-4aa1-b1f4-14b9e6eecd76`.
+1. The Worker name is **baharan-academy-api**. Its D1 binding must be named **DB** and point to database ID `e39bdbeb-1b77-4aa1-b1f4-14b9e6eecd76`.
 2. Set Worker variable `ALLOWED_ORIGIN` to `https://zerynxcloudflare-byte.github.io`.
 3. Add Worker secrets `BOOTSTRAP_SECRET` (long random one-time setup secret) and `JWT_SECRET` (long random secret). Never commit these values.
 4. Apply the SQL migration in `worker/migrations/0001_initial.sql`.
 5. Deploy the Worker source from `worker/` using Wrangler or the Cloudflare dashboard.
 
-The first administrator is created through the one-time bootstrap endpoint. The bootstrap secret is required and should be rotated/removed after setup. Do not expose it in browser code or public files.
+The first administrator is created through the one-time bootstrap endpoint. The bootstrap secret is required and should be removed after setup. Do not expose it in browser code or public files.
 
 ## GitHub Pages
 Enable Pages for the `main` branch and repository root. The site uses relative asset paths and can be served from the repository Pages URL.
