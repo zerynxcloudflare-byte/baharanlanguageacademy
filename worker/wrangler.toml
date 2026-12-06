@@ -1,0 +1,11 @@
+name = "worker-app"
+main = "src/index.js"
+compatibility_date = "2026-12-06"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "baharan-academy-db"
+database_id = "e39bdbeb-1b77-4aa1-b1f4-14b9e6eecd76"
+
+[vars]
+ALLOWED_ORIGIN = "https://zerynxcloudflare-byte.github.io"
